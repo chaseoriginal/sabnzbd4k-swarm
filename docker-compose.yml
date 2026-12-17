@@ -1,6 +1,6 @@
 services:
   sabnzbd:
-    image: lscr.io/linuxserver/sabnzbd:latest@sha256:21977cca8cc4a4ff31b0c0ae1469bc31d2c3b4265f9a9ad74186e40c8efde850
+    image: lscr.io/linuxserver/sabnzbd:5.2.0-ls288
     environment:
     - PUID=1000
     - PGID=33
